@@ -1,5 +1,7 @@
 # Car
 
+### Car was rewritten in D as 4.0 and this version will be released soon; the docs will of course be completely rewritten after this.
+
 Car is a package manager made for Redrose Linux. It is created to be very minimalistic and is written in Nim.
 
 ## Most used commands

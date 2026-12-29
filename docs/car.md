@@ -1,6 +1,6 @@
 # `car`
 
-### Car was rewritten in D as 4.0 and this version will be released soon; the docs are now replaced.
+### Car was rewritten in D as 4.0 and this version is released; a new Redrose version with 4.0 will come out soon.
 
 Car is the package manager for Redrose Linux. It has been rewritten multiple times and is written in D (historically Nim, C and Python :sob:). It has its own package format `.car.tar.zst` (historically `.tar.zst` and `install_script` :sob:). It can install other package types, too: `.pkg.tar.zst` (Arch Linux), `.deb` (Debian) and AppImage. It is made to be quick. For storing settings and records it uses SQLite3 instead of the old approach (making a new file for everything). The newly released 4.0 version can also be used as a Dlang library.
 
